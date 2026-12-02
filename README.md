@@ -5,7 +5,7 @@ Building skills in Computer Networking, Cybersecurity, and Cloud Computing. Pass
 
 
 ## Certifications
-- [CompTIA Security+](https://www.credly.com/earner/earned/share/b924a9b1-0176-4bf1-b749-c13018fb8379)
+- [CompTIA Security+](https://www.credly.com/badges/b924a9b1-0176-4bf1-b749-c13018fb8379/public_url)
 
 
 
